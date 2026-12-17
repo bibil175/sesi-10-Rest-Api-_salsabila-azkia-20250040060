@@ -1,0 +1,16 @@
+{
+  "name": "rest-api-prisma",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.0",
+    "express": "4.21.2"
+  },
+  "devDependencies": {
+    "prisma": "6.19.0"
+  }
+}
